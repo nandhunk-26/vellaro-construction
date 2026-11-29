@@ -1,4 +1,4 @@
-# Vellaro Build — Construction & Engineering Web Application
+# Zerubbabel  Build — Construction & Engineering Web Application
 
 A React + TypeScript + Cloudflare Workers web application built with an editorial architectural design, strictly 5 primary navigation items, and hardened Cloudflare edge security.
 
